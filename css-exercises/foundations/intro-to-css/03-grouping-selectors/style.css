@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+.BotonNegro{
+    background-color: black;
+    color: white;
+
+}
+
+.BotonAmarillo {
+    background-color: yellow;
+    color: black;
+}
+
+.BotonAmarillo, .BotonNegro{
+    font-size: 28px;
+    font-family: Helvetica, Times New Roman, sans-serif;
+}
